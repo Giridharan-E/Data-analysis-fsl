@@ -1,0 +1,76 @@
+DataComPy Comparison
+-------------------
+
+DataFrame Summary
+-----------------
+
+DataFrame  Columns  Rows
+---------  -------  ----
+INPUT            5    96
+OUTPUT           5    94
+
+
+Column Summary
+--------------
+
+Number of columns in common: 5
+Number of columns in INPUT but not in OUTPUT: 0
+Number of columns in OUTPUT but not in INPUT: 0
+
+Row Summary
+-----------
+
+Matched on: emp id
+Any duplicates on match values: No
+Default Absolute Tolerance: 1e-09
+Default Relative Tolerance: 0
+Number of rows in common: 94
+Number of rows in INPUT but not in OUTPUT: 2
+Number of rows in OUTPUT but not in INPUT: 0
+
+Number of rows with some compared columns unequal: 77
+Number of rows with all compared columns equal: 17
+
+Column Comparison
+-----------------
+
+Number of columns compared with some values unequal: 2
+Number of columns compared with all values equal: 3
+Total number of values which compare unequal: 79
+
+Columns with Unequal Values or Types
+------------------------------------
+
+Column  INPUT dtype  OUTPUT dtype  # Unequal  Max Diff  # Null Diff  Rel Tol  Abs Tol
+------  -----------  ------------  ---------  --------  -----------  -------  -------
+leaves  float64      float64               2    2.0000            0   0.0000   0.0000
+tat     float64      int64                77    0.0000           77   0.0000   0.0000
+
+
+Sample Rows with Unequal Values
+-------------------------------
+
+    emp id  leaves (INPUT)  leaves (OUTPUT)
+0  1158377             2.0              0.0
+1  1184876             2.0              1.0
+
+    emp id  tat (INPUT)  tat (OUTPUT)
+0  1192090          NaN           1.0
+1  1215561          NaN           1.0
+2  1217726          NaN           1.0
+3  1086113          NaN           1.0
+4  1216749          NaN           1.0
+5  1206076          NaN           1.0
+6  1151643          NaN           1.0
+7  1158378          NaN           1.0
+8  1169232          NaN           1.0
+9  1201036          NaN           1.0
+
+
+
+Sample Rows Only in INPUT (First 10 Columns)
+--------------------------------------------
+
+    emp id  util  quality  leaves  tat
+0  1058250   0.0   0.8750     3.0  NaN
+1  1100628   0.0   0.9444     2.0  NaN

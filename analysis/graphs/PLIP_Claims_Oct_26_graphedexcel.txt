@@ -1,0 +1,31 @@
+== data/output/PLIP Claims Oct'26.xlsx
+
+===  Dependency Graph Summary ===
+Cell/Node count             113816
+Dependency count            246700
+
+
+===  Most connected nodes     ===
+Associates (2)!AA3           6943 
+Associates (2)!F3            6020 
+Associates!G3                6019 
+Associates (2)!AA2           3935 
+Associates!AD2:AK8           3044 
+Associates!AE2:AG8           3030 
+Associates!AM3:AO8           3027 
+Associates (2)!AH5:AJ10      3027 
+Associates!AB2               3011 
+Associates!AB3               3010 
+
+===  Most used functions      ===
+IF                          137092
+SUM                         27974
+VLOOKUP                     27139
+ABS                         13883
+IFERROR                     13470
+ISERROR                      3521
+OR                            511
+ROUND                           8
+SUMPRODUCT                      3
+SUBTOTAL                        2
+

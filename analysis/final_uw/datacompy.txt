@@ -1,0 +1,63 @@
+input sheet: Associates; raw input rows 34. 
+
+DataComPy Comparison
+-------------------
+
+DataFrame Summary
+-----------------
+
+DataFrame  Columns  Rows
+---------  -------  ----
+INPUT            4    34
+OUTPUT           4    34
+
+
+Column Summary
+--------------
+
+Number of columns in common: 4
+Number of columns in INPUT but not in OUTPUT: 0
+Number of columns in OUTPUT but not in INPUT: 0
+
+Row Summary
+-----------
+
+Matched on: emp id
+Any duplicates on match values: No
+Default Absolute Tolerance: 1e-06
+Default Relative Tolerance: 0
+Number of rows in common: 34
+Number of rows in INPUT but not in OUTPUT: 0
+Number of rows in OUTPUT but not in INPUT: 0
+
+Number of rows with some compared columns unequal: 9
+Number of rows with all compared columns equal: 25
+
+Column Comparison
+-----------------
+
+Number of columns compared with some values unequal: 1
+Number of columns compared with all values equal: 3
+Total number of values which compare unequal: 9
+
+Columns with Unequal Values or Types
+------------------------------------
+
+Column  INPUT dtype  OUTPUT dtype  # Unequal  Max Diff  # Null Diff  Rel Tol  Abs Tol
+------  -----------  ------------  ---------  --------  -----------  -------  -------
+leaves  float64      float64               9    3.0000            0   0.0000   0.0000
+
+
+Sample Rows with Unequal Values
+-------------------------------
+
+    emp id  leaves (INPUT)  leaves (OUTPUT)
+0  1178062             3.0              2.0
+1  1215609             3.5              0.5
+2  1205984             2.0              1.0
+3  1205051             3.0              2.0
+4  1201231             3.0              1.0
+5  1177987             4.0              3.0
+6  1177203             1.0              0.0
+7  1194295             3.0              0.0
+8  1215610             1.0              0.0

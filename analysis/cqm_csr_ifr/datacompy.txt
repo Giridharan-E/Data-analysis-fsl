@@ -1,0 +1,58 @@
+input sheet: Sheet1; raw input rows 24. 
+
+DataComPy Comparison
+-------------------
+
+DataFrame Summary
+-----------------
+
+DataFrame  Columns  Rows
+---------  -------  ----
+INPUT            4    24
+OUTPUT           4    24
+
+
+Column Summary
+--------------
+
+Number of columns in common: 4
+Number of columns in INPUT but not in OUTPUT: 0
+Number of columns in OUTPUT but not in INPUT: 0
+
+Row Summary
+-----------
+
+Matched on: emp id
+Any duplicates on match values: No
+Default Absolute Tolerance: 1e-06
+Default Relative Tolerance: 0
+Number of rows in common: 24
+Number of rows in INPUT but not in OUTPUT: 0
+Number of rows in OUTPUT but not in INPUT: 0
+
+Number of rows with some compared columns unequal: 3
+Number of rows with all compared columns equal: 21
+
+Column Comparison
+-----------------
+
+Number of columns compared with some values unequal: 1
+Number of columns compared with all values equal: 3
+Total number of values which compare unequal: 3
+
+Columns with Unequal Values or Types
+------------------------------------
+
+Column   INPUT dtype  OUTPUT dtype  # Unequal  Max Diff  # Null Diff  Rel Tol  Abs Tol
+-------  -----------  ------------  ---------  --------  -----------  -------  -------
+leaves   float64      int64                 0    0.0000            0   0.0000   0.0000
+quality  float64      float64               3    0.0000            3   0.0000   0.0000
+
+
+Sample Rows with Unequal Values
+-------------------------------
+
+    emp id  quality (INPUT)  quality (OUTPUT)
+0  1211462              NaN            1.0000
+1  1188516              NaN            0.9852
+2  1083241              NaN            0.9901

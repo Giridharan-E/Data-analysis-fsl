@@ -1,0 +1,19 @@
+[figs] output rows=36
+parameters: thresholds util/qual/tat/leaves/svc/unpl = 0.98/0.98/1/2/0/0  weights = 0.15/0.55/0.05/0.1/0.15  gate=0.95
+budget(AB2)=43197.59  cap per weight(AB3)=6000
+python vs excel mismatches -> total score: 0, weightage: 0, payment: 0
+paid people=15  paid sum=43,198  unspent=-0
+score values among paid: [0.97, 0.9775, 0.985, 1.0]
+why paid / not paid:
+why
+PAID                       15
+utilization < threshold    11
+leaves > limit              6
+quality < threshold         3
+unplanned leave             1
+INPUT sheet 'PLIP_Associate': rows=42 input had 9 rows sharing an Emp Id -> aggregated (util SUM, quality MEAN, leaves MAX)
+datacompy/merge: common=36 only-in-input=0 only-in-output=0
+  column util: unequal values = 3
+  column quality: unequal values = 0
+  column leaves: unequal values = 10
+profile written

@@ -1,0 +1,17 @@
+[final_uw] output rows=34
+parameters: thresholds util/qual/tat/leaves/svc/unpl = 0.98/0.98/1/2/0/0  weights = 0.15/0.55/0.05/0.1/0.15  gate=0.95
+budget(AB2)=33061.69  cap per weight(AB3)=6000
+python vs excel mismatches -> total score: 0, weightage: 0, payment: 0
+paid people=4  paid sum=17,755  unspent=15,307
+score values among paid: [0.97, 0.985, 1.0]
+why paid / not paid:
+why
+utilization < threshold    21
+unplanned leave             9
+PAID                        4
+INPUT sheet 'Associates': rows=34 
+datacompy/merge: common=34 only-in-input=0 only-in-output=0
+  column util: unequal values = 0
+  column quality: unequal values = 0
+  column leaves: unequal values = 9
+profile written

@@ -1,0 +1,17 @@
+[cqm_csr_ifr] output rows=24
+parameters: thresholds util/qual/tat/leaves/svc/unpl = 0.98/0.98/1/2/0/0  weights = 0.15/0.55/0.05/0.1/0.15  gate=0.95
+budget(AB2)=27186.21  cap per weight(AB3)=6000
+python vs excel mismatches -> total score: 0, weightage: 0, payment: 0
+paid people=12  paid sum=27,186  unspent=0
+score values among paid: [0.97, 0.985, 1.0]
+why paid / not paid:
+why
+PAID                       12
+utilization < threshold    11
+unplanned leave             1
+INPUT sheet 'Sheet1': rows=24 
+datacompy/merge: common=24 only-in-input=0 only-in-output=0
+  column util: unequal values = 0
+  column quality: unequal values = 3
+  column leaves: unequal values = 0
+profile written

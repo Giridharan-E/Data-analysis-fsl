@@ -1,0 +1,87 @@
+input sheet: PLIP_Associate; raw input rows 39. input had 21 rows sharing an Emp Id -> aggregated (util SUM, quality MEAN, leaves MAX)
+
+DataComPy Comparison
+-------------------
+
+DataFrame Summary
+-----------------
+
+DataFrame  Columns  Rows
+---------  -------  ----
+INPUT            4    25
+OUTPUT           4    25
+
+
+Column Summary
+--------------
+
+Number of columns in common: 4
+Number of columns in INPUT but not in OUTPUT: 0
+Number of columns in OUTPUT but not in INPUT: 0
+
+Row Summary
+-----------
+
+Matched on: emp id
+Any duplicates on match values: No
+Default Absolute Tolerance: 1e-06
+Default Relative Tolerance: 0
+Number of rows in common: 25
+Number of rows in INPUT but not in OUTPUT: 0
+Number of rows in OUTPUT but not in INPUT: 0
+
+Number of rows with some compared columns unequal: 21
+Number of rows with all compared columns equal: 4
+
+Column Comparison
+-----------------
+
+Number of columns compared with some values unequal: 3
+Number of columns compared with all values equal: 1
+Total number of values which compare unequal: 35
+
+Columns with Unequal Values or Types
+------------------------------------
+
+Column   INPUT dtype  OUTPUT dtype  # Unequal  Max Diff  # Null Diff  Rel Tol  Abs Tol
+-------  -----------  ------------  ---------  --------  -----------  -------  -------
+leaves   float64      float64              14    0.0000           14   0.0000   0.0000
+quality  float64      float64              14    0.0250           11   0.0000   0.0000
+util     float64      float64               7    1.1355            0   0.0000   0.0000
+
+
+Sample Rows with Unequal Values
+-------------------------------
+
+    emp id  util (INPUT)  util (OUTPUT)
+0  1161920        1.6716         0.8358
+1  1179291        1.6646         0.8323
+2  1195483        1.0326         0.5163
+3  1194878        1.1280         0.5640
+4  1200897        1.6914         0.8457
+5  1172408        1.6656         0.8328
+6  1178879        2.2710         1.1355
+
+    emp id  quality (INPUT)  quality (OUTPUT)
+0  1201092              NaN            1.0000
+1  1191739              NaN            1.0000
+2  1191653              NaN            0.9697
+3  1165373              NaN            0.9800
+4  1199148              NaN            0.9875
+5  1198057              NaN            1.0000
+6  1200897           0.9942            0.9971
+7  1201429              NaN            0.9800
+8  1193634              NaN            1.0000
+9  1161920           1.0000            0.9875
+
+    emp id  leaves (INPUT)  leaves (OUTPUT)
+0  1143782             NaN              0.0
+1  1172408             NaN              0.0
+2  1201429             NaN              0.0
+3  1198057             NaN              0.0
+4  1212141             NaN              0.0
+5  1201413             NaN              0.0
+6  1193634             NaN              0.0
+7  1191653             NaN              0.0
+8  1200965             NaN              0.0
+9  1178879             NaN              0.0

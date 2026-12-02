@@ -1,0 +1,11 @@
+key,out_rows,paid,budget,paid_sum,score_mismatch,weight_mismatch,pay_mismatch,diff_util,diff_quality,diff_leaves,in_rows,only_in_input,only_in_output,quality_tbd_or_blank_in_input
+retention,94,29,97896,97896,0,0,0,0,0,2,96,2,0,19
+bankruptcy,24,20,24813,24813,0,0,0,0,0,0,24,0,0,0
+cqm_csr_ifr,24,12,27186,27186,0,0,0,0,3,0,24,0,0,3
+final_uw,34,4,33062,17755,0,0,0,0,0,9,34,0,0,0
+figs,36,15,43198,43198,0,0,0,3,0,10,42,0,0,0
+bids,25,7,29432,29432,0,0,0,7,14,14,39,0,0,11
+c_and_r,30,17,32515,32515,0,0,0,0,0,0,30,0,0,0
+insu_modd,22,7,21344,21344,0,0,0,0,0,0,22,0,0,0
+claims,24,16,34455,34455,0,0,0,0,0,0,24,0,0,0
+qm,52,37,62763,62763,0,0,0,0,0,0,52,0,0,0

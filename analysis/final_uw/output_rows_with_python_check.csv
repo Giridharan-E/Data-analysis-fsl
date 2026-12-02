@@ -1,0 +1,35 @@
+row,manager,emp,name,proc,util,util_sc,quality,qual_sc,tat,tat_sc,wd,leaves,att,leave_sc,svc,svc_sc,unpl,eligible,total,weight,pay,py_total,py_weight,py_pay,why
+14,Shaik,1166056,Ahmed Feroz,MOD Doc Final Underwriting,0.4655,0.0,1.0,0.55,1,0.05,21,0.0,1.0,0.1,0,0.15,0,Yes,0.0,0.0,0.0,0.0,0.0,0.0,utilization < threshold
+15,Shaik,1183714,Venu Tanneru,MOD Doc Final Underwriting,0.4449,0.0,1.0,0.55,1,0.05,21,0.0,1.0,0.1,0,0.15,0,Yes,0.0,0.0,0.0,0.0,0.0,0.0,utilization < threshold
+16,Shaik,1195242,Rishikesh Ramlal,MOD Doc Final Underwriting,0.4244,0.0,1.0,0.55,1,0.05,21,0.0,1.0,0.1,0,0.15,0,Yes,0.0,0.0,0.0,0.0,0.0,0.0,utilization < threshold
+17,Shaik,1193660,Prashanth Kaithi,MOD Doc Final Underwriting,0.4449,0.0,1.0,0.55,1,0.05,21,0.0,1.0,0.1,0,0.15,0,Yes,0.0,0.0,0.0,0.0,0.0,0.0,utilization < threshold
+18,Shaik,1177987,Nallani Hari,MOD Doc Final Underwriting,0.5581,0.0,0.9848484848484849,0.55,1,0.05,21,3.0,0.8571428571428572,0.0,0,0.15,1,No,0.0,0.0,0.0,0.0,0.0,0.0,unplanned leave
+19,Shaik,1178062,BIchala Tharun,MOD Doc Final Underwriting,0.4392,0.0,1.0,0.55,1,0.05,21,2.0,0.9047619047619048,0.06999999999999999,0,0.15,1,No,0.0,0.0,0.0,0.0,0.0,0.0,unplanned leave
+20,Shaik,1178060,Mahendar,MOD Doc Final Underwriting,0.3274,0.0,1.0,0.55,1,0.05,21,3.0,0.8571428571428572,0.0,0,0.15,0,Yes,0.0,0.0,0.0,0.0,0.0,0.0,utilization < threshold
+21,Shaik,1178065,Suresh Sabhavat,MOD Doc Final Underwriting,1.0131,0.15,1.0,0.55,1,0.05,21,0.0,1.0,0.1,0,0.15,0,Yes,1.0,1.0,6000.0,1.0,1.0,6000.0,PAID
+22,Shaik,1199449,Muddapuram Sharath,MOD Doc Final Underwriting,1.0289,0.15,1.0,0.55,1,0.05,21,2.0,0.9047619047619048,0.06999999999999999,0,0.15,0,Yes,0.9700000000000001,0.4168333333333343,2501.0000000000055,0.9700000000000001,0.4168333333333343,2501.0000000000055,PAID
+23,Shaik,1201281,Ganji Phanindra Sai,MOD Doc Final Underwriting,1.0131,0.15,1.0,0.55,1,0.05,21,0.0,1.0,0.1,0,0.15,0,Yes,1.0,1.0,6000.0,1.0,1.0,6000.0,PAID
+24,Shaik,1201243,Sutramay Manish Rao,MOD Doc Final Underwriting,0.3809,0.0,1.0,0.55,1,0.05,21,1.0,0.9523809523809523,0.085,0,0.15,0,Yes,0.0,0.0,0.0,0.0,0.0,0.0,utilization < threshold
+25,Shaik,1201139,Shivani Ambadasrao,MOD Doc Final Underwriting,0.5977,0.0,1.0,0.55,1,0.05,21,2.0,0.9047619047619048,0.06999999999999999,0,0.15,0,Yes,0.0,0.0,0.0,0.0,0.0,0.0,utilization < threshold
+26,Shaik,1201230,Gembali Uday Kumar,MOD Doc Final Underwriting,0.3594,0.0,0.96,0.0,1,0.05,21,0.0,1.0,0.1,0,0.15,0,Yes,0.0,0.0,0.0,0.0,0.0,0.0,utilization < threshold
+27,Shaik,1196935,Pavani Busaveni,MOD Doc Final Underwriting,0.5339,0.0,1.0,0.55,1,0.05,21,0.0,1.0,0.1,0,0.15,0,Yes,0.0,0.0,0.0,0.0,0.0,0.0,utilization < threshold
+28,Shaik,1194295,kurma Snehith,MOD Doc Final Underwriting,0.3434,0.0,1.0,0.55,1,0.05,21,0.0,1.0,0.1,0,0.15,3,No,0.0,0.0,0.0,0.0,0.0,0.0,unplanned leave
+29,Shaik,1205984,Dupati Karthik,MOD Doc Final Underwriting,0.1797,0.0,1.0,0.55,1,0.05,21,1.0,0.9523809523809523,0.085,0,0.15,1,No,0.0,0.0,0.0,0.0,0.0,0.0,unplanned leave
+30,Shaik,1205051,Battu Mahesh,MOD Doc Final Underwriting,0.1643,0.0,1.0,0.55,1,0.05,21,2.0,0.9047619047619048,0.06999999999999999,0,0.15,1,No,0.0,0.0,0.0,0.0,0.0,0.0,unplanned leave
+31,Shaik,1202870,Emmadi Shashikanth,MOD Doc Final Underwriting,0.5327,0.0,1.0,0.55,1,0.05,21,4.0,0.8095238095238095,0.0,0,0.15,0,Yes,0.0,0.0,0.0,0.0,0.0,0.0,utilization < threshold
+32,Shaik,1206076,Konathala Hemanth Kumar,MOD Doc Final Underwriting,0.4313,0.0,1.0,0.55,1,0.05,21,0.0,1.0,0.1,0,0.15,0,Yes,0.0,0.0,0.0,0.0,0.0,0.0,utilization < threshold
+33,Shaik,1119878,Manjunath Doolam,Old Trial Underwriting,0.1720394736842105,0.0,1.0,0.55,1,0.05,21,2.0,0.9047619047619048,0.06999999999999999,0,0.15,0,Yes,0.0,0.0,0.0,0.0,0.0,0.0,utilization < threshold
+34,Shaik,1196772,Paitipati Sarath,Old Trial Underwriting,0.16326754385964912,0.0,1.0,0.55,1,0.05,21,1.0,0.9523809523809523,0.085,0,0.15,0,Yes,0.0,0.0,0.0,0.0,0.0,0.0,utilization < threshold
+35,Shaik,1201231,Venkatesh Nagendra,Old Trial Underwriting,0.14451754385964913,0.0,1.0,0.55,1,0.05,21,1.0,0.9523809523809523,0.085,0,0.15,2,No,0.0,0.0,0.0,0.0,0.0,0.0,unplanned leave
+36,Shaik,1149739,"Balasubramani, Divakar",New Trial Underwriting,0.2667,0.0,1.0,0.55,1,0.05,21,0.0,1.0,0.1,0,0.15,0,Yes,0.0,0.0,0.0,0.0,0.0,0.0,utilization < threshold
+37,Shaik,1165942,"Sreenivasulu, Kolleboina",New Trial Underwriting,0.6737,0.0,1.0,0.55,1,0.05,21,2.0,0.9047619047619048,0.06999999999999999,0,0.15,0,Yes,0.0,0.0,0.0,0.0,0.0,0.0,utilization < threshold
+38,Shaik,1144314,"Kishore, Hanumanth",New Trial Underwriting,1.0817,0.15,1.0,0.55,1,0.05,21,1.0,0.9523809523809523,0.085,0,0.15,0,Yes,0.9850000000000001,0.5423333333333343,3254.000000000006,0.9850000000000001,0.5423333333333343,3254.000000000006,PAID
+39,Shaik,1149707,"Pavaku, Ganesh",New Trial Underwriting,0.5525,0.0,1.0,0.55,1,0.05,21,0.0,1.0,0.1,0,0.15,0,Yes,0.0,0.0,0.0,0.0,0.0,0.0,utilization < threshold
+40,Shaik,1166784,"Shivani, Elemineti",New Trial Underwriting,0.3333,0.0,1.0,0.55,1,0.05,21,0.0,1.0,0.1,0,0.15,0,Yes,0.0,0.0,0.0,0.0,0.0,0.0,utilization < threshold
+41,Shaik,1177203,"Goshke, Saiprasad",New Trial Underwriting,0.5397,0.0,0.9861,0.55,1,0.05,21,0.0,1.0,0.1,0,0.15,1,No,0.0,0.0,0.0,0.0,0.0,0.0,unplanned leave
+42,Shaik,1195551,"Chikkaramiah, Krupa",New Trial Underwriting,0.7233,0.0,0.9902,0.55,1,0.05,21,1.0,0.9523809523809523,0.085,0,0.15,0,Yes,0.0,0.0,0.0,0.0,0.0,0.0,utilization < threshold
+43,Shaik,1170028,"Selvam, Mariappan",New Trial Underwriting,0.6035,0.0,0.95,0.0,1,0.05,21,0.0,1.0,0.1,0,0.15,0,Yes,0.0,0.0,0.0,0.0,0.0,0.0,utilization < threshold
+44,Shaik,1193599,Vinaykumar Venkataramana,New Trial Underwriting,0.6908,0.0,1.0,0.55,1,0.05,21,1.0,0.9523809523809523,0.085,0,0.15,0,Yes,0.0,0.0,0.0,0.0,0.0,0.0,utilization < threshold
+45,Shaik,1199116,"Murugesan, Deepak",New Trial Underwriting,0.795,0.0,0.9634,0.0,1,0.05,21,1.0,0.9523809523809523,0.085,0,0.15,0,Yes,0.0,0.0,0.0,0.0,0.0,0.0,utilization < threshold
+46,Shaik,1215609,"Sagar, Lalitha",New Trial Underwriting,0.0121,0.0,1.0,0.55,1,0.05,21,0.5,0.9761904761904762,0.1,0,0.15,3,No,0.0,0.0,0.0,0.0,0.0,0.0,unplanned leave
+47,Shaik,1215610,"Reddy, Chittamuri",New Trial Underwriting,0.0175,0.0,1.0,0.55,1,0.05,21,0.0,1.0,0.1,0,0.15,1,No,0.0,0.0,0.0,0.0,0.0,0.0,unplanned leave

@@ -1,0 +1,70 @@
+input sheet: PLIP_Associate; raw input rows 42. input had 9 rows sharing an Emp Id -> aggregated (util SUM, quality MEAN, leaves MAX)
+
+DataComPy Comparison
+-------------------
+
+DataFrame Summary
+-----------------
+
+DataFrame  Columns  Rows
+---------  -------  ----
+INPUT            4    36
+OUTPUT           4    36
+
+
+Column Summary
+--------------
+
+Number of columns in common: 4
+Number of columns in INPUT but not in OUTPUT: 0
+Number of columns in OUTPUT but not in INPUT: 0
+
+Row Summary
+-----------
+
+Matched on: emp id
+Any duplicates on match values: No
+Default Absolute Tolerance: 1e-06
+Default Relative Tolerance: 0
+Number of rows in common: 36
+Number of rows in INPUT but not in OUTPUT: 0
+Number of rows in OUTPUT but not in INPUT: 0
+
+Number of rows with some compared columns unequal: 13
+Number of rows with all compared columns equal: 23
+
+Column Comparison
+-----------------
+
+Number of columns compared with some values unequal: 2
+Number of columns compared with all values equal: 2
+Total number of values which compare unequal: 13
+
+Columns with Unequal Values or Types
+------------------------------------
+
+Column  INPUT dtype  OUTPUT dtype  # Unequal  Max Diff  # Null Diff  Rel Tol  Abs Tol
+------  -----------  ------------  ---------  --------  -----------  -------  -------
+leaves  float64      float64              10    0.0000           10   0.0000   0.0000
+util    float64      float64               3    1.3685            0   0.0000   0.0000
+
+
+Sample Rows with Unequal Values
+-------------------------------
+
+    emp id  util (INPUT)  util (OUTPUT)
+0  1182697        2.1646         1.0823
+1  1107304        2.5185         1.1500
+2  1160793        1.5737         0.7410
+
+    emp id  leaves (INPUT)  leaves (OUTPUT)
+0  1143779             NaN              0.0
+1  1168753             NaN              0.0
+2  1216664             NaN              0.0
+3  1216777             NaN              0.0
+4  1197241             NaN              0.0
+5  1198056             NaN              0.0
+6  1216673             NaN              0.0
+7  1215608             NaN              0.0
+8  1196760             NaN              0.0
+9  1193661             NaN              0.0

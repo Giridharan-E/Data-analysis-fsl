@@ -1,0 +1,95 @@
+row,manager,emp,name,proc,util,util_sc,quality,qual_sc,tat,tat_sc,wd,leaves,att,leave_sc,svc,svc_sc,unpl,eligible,total,weight,pay,py_total,py_weight,py_pay,why
+14,Vinod N,1187707,Abdul Javeed,Retention Evaluator,1.3575,0.15,0.981,0.55,1,0.05,21,0.0,1.0,0.1,0,0.15,1,No,0.0,0.0,0.0,0.0,0.0,0.0,unplanned leave
+15,Vinod N,1194218,Abhishek Ambareesh,Retention Evaluator,1.4592,0.15,0.9941,0.55,1,0.05,21,3.0,0.8571428571428572,0.0,0,0.15,0,Yes,0.0,0.0,0.0,0.0,0.0,0.0,leaves > limit
+16,Vinod N,1114240,Amar Mohanty,Retention Evaluator,1.5018,0.15,1.0,0.55,1,0.05,21,0.0,1.0,0.1,0,0.15,0,Yes,1.0,1.0,4456.893514828777,1.0,1.0,4456.893514828777,PAID
+17,Vinod N,1179073,Anusha M,Retention Evaluator,1.4825,0.15,0.9713,0.0,1,0.05,21,2.0,0.9047619047619048,0.06999999999999999,0,0.15,0,Yes,0.0,0.0,0.0,0.0,0.0,0.0,quality < threshold
+18,Vinod N,1201135,C Sobha,Retention Evaluator,1.5186,0.15,0.9873,0.55,1,0.05,21,0.0,1.0,0.1,0,0.15,1,No,0.0,0.0,0.0,0.0,0.0,0.0,unplanned leave
+19,Vinod N,1201283,Kollavalla Pooja,Retention Evaluator,1.4624,0.15,0.9867,0.55,1,0.05,21,0.0,1.0,0.1,0,0.15,0,Yes,1.0,1.0,4456.893514828777,1.0,1.0,4456.893514828777,PAID
+20,Vinod N,1111164,Kotha Goud,Retention Evaluator,1.5055,0.15,1.0,0.55,1,0.05,21,2.0,0.9047619047619048,0.06999999999999999,0,0.15,0,Yes,0.9700000000000001,0.4168333333333343,1857.7817800977996,0.9700000000000001,0.4168333333333343,1857.7817800977996,PAID
+21,Vinod N,1195524,Lakhdharam Shyam Kumar,Retention Evaluator,1.4925,0.15,0.9831,0.55,1,0.05,21,5.0,0.7619047619047619,0.0,0,0.15,0,Yes,0.0,0.0,0.0,0.0,0.0,0.0,leaves > limit
+22,Vinod N,1172788,Mohammed Iqbal R,Retention Evaluator,1.4417,0.15,0.9818,0.55,1,0.05,21,1.0,0.9523809523809523,0.085,0,0.15,0,Yes,0.9850000000000001,0.5423333333333343,2417.1219162088114,0.9850000000000001,0.5423333333333343,2417.1219162088114,PAID
+23,Vinod N,1194156,Palakunta Keshava,Retention Evaluator,1.4417,0.15,0.9837,0.55,1,0.05,21,2.0,0.9047619047619048,0.06999999999999999,0,0.15,1,No,0.0,0.0,0.0,0.0,0.0,0.0,unplanned leave
+24,Vinod N,1170212,Ramakrishna Palaparthi,Retention Evaluator,1.5005,0.15,0.9852,0.55,1,0.05,21,4.0,0.8095238095238095,0.0,0,0.15,1,No,0.0,0.0,0.0,0.0,0.0,0.0,unplanned leave
+25,Vinod N,1202055,Rohit V K,Retention Evaluator,1.4859,0.15,1.0,0.55,1,0.05,21,1.0,0.9523809523809523,0.085,0,0.15,1,No,0.0,0.0,0.0,0.0,0.0,0.0,unplanned leave
+26,Vinod N,1192090,Rupa Gurram,Retention Evaluator,1.4712,0.15,0.9955,0.55,1,0.05,21,0.0,1.0,0.1,0,0.15,0,Yes,1.0,1.0,4456.893514828777,1.0,1.0,4456.893514828777,PAID
+27,Vinod N,1198052,Silpa Kandukuri,Retention Evaluator,1.4927,0.15,0.9796,0.0,1,0.05,21,0.0,1.0,0.1,0,0.15,1,No,0.0,0.0,0.0,0.0,0.0,0.0,unplanned leave
+28,Vinod N,1169984,Sunil G R,Retention Evaluator,1.4673,0.15,0.9903,0.55,1,0.05,21,3.0,0.8571428571428572,0.0,0,0.15,1,No,0.0,0.0,0.0,0.0,0.0,0.0,unplanned leave
+29,Vinod N,1189187,Suvarna N,Retention Evaluator,1.4466,0.15,1.0,0.55,1,0.05,21,10.0,0.5238095238095238,0.0,0,0.15,0,Yes,0.0,0.0,0.0,0.0,0.0,0.0,leaves > limit
+30,Vinod N,1199170,Thavamani Chinnakannan,Retention Evaluator,1.4906,0.15,0.9671,0.0,1,0.05,21,1.0,0.9523809523809523,0.085,0,0.15,0,Yes,0.0,0.0,0.0,0.0,0.0,0.0,quality < threshold
+31,Vinod N,1114094,Vemula Parwathalu,Retention Evaluator,1.5053,0.15,0.9953,0.55,1,0.05,21,1.0,0.9523809523809523,0.085,0,0.15,0,Yes,0.9850000000000001,0.5423333333333343,2417.1219162088114,0.9850000000000001,0.5423333333333343,2417.1219162088114,PAID
+32,Vinod N,1086113,Vinaykumar Nidagundi,Retention Evaluator,1.5114,0.15,1.0,0.55,1,0.05,21,1.0,0.9523809523809523,0.085,0,0.15,0,Yes,0.9850000000000001,0.5423333333333343,2417.1219162088114,0.9850000000000001,0.5423333333333343,2417.1219162088114,PAID
+33,Vinod N,1192914,Jyothi Kumari,Retention Evaluator,1.5186,0.15,0.9898,0.55,1,0.05,21,0.0,1.0,0.1,0,0.15,0,Yes,1.0,1.0,4456.893514828777,1.0,1.0,4456.893514828777,PAID
+34,Vinod N,1202865,Aishwarya Sekhar,Retention Evaluator,1.4815,0.15,0.9814,0.55,1,0.05,21,1.0,0.9523809523809523,0.085,0,0.15,1,No,0.0,0.0,0.0,0.0,0.0,0.0,unplanned leave
+35,Vinod N,1187689,Athira P K,Retention Evaluator,1.5114,0.15,1.0,0.55,1,0.05,21,0.0,1.0,0.1,0,0.15,0,Yes,1.0,1.0,4456.893514828777,1.0,1.0,4456.893514828777,PAID
+36,Vinod N,1192899,Bandi Javali,Retention Evaluator,1.494,0.15,0.9898,0.55,1,0.05,21,1.0,0.9523809523809523,0.085,0,0.15,0,Yes,0.9850000000000001,0.5423333333333343,2417.1219162088114,0.9850000000000001,0.5423333333333343,2417.1219162088114,PAID
+37,Vinod N,1199824,Bandi Prathyusha,Retention Evaluator,1.4903,0.15,0.9835,0.55,1,0.05,21,1.0,0.9523809523809523,0.085,0,0.15,0,Yes,0.9850000000000001,0.5423333333333343,2417.1219162088114,0.9850000000000001,0.5423333333333343,2417.1219162088114,PAID
+38,Vinod N,1158377,Chakrapani Bujaraju,Retention Evaluator,1.5006,0.15,0.9894,0.55,1,0.05,21,0.0,1.0,0.1,0,0.15,2,No,0.0,0.0,0.0,0.0,0.0,0.0,unplanned leave
+39,Vinod N,1114091,David Raju,Retention Evaluator,1.5104,0.15,1.0,0.55,1,0.05,21,1.0,0.9523809523809523,0.085,0,0.15,0,Yes,0.9850000000000001,0.5423333333333343,2417.1219162088114,0.9850000000000001,0.5423333333333343,2417.1219162088114,PAID
+40,Vinod N,1201036,Divya M,Retention Evaluator,1.4532,0.15,0.9897,0.55,1,0.05,21,0.5,0.9761904761904762,0.1,0,0.15,0,Yes,1.0,1.0,4456.893514828777,1.0,1.0,4456.893514828777,PAID
+41,Vinod N,1213347,Gorli Sivasankar,Retention Evaluator,1.4006,0.15,1.0,0.55,1,0.05,21,2.0,0.9047619047619048,0.06999999999999999,0,0.15,0,Yes,0.9700000000000001,0.4168333333333343,1857.7817800977996,0.9700000000000001,0.4168333333333343,1857.7817800977996,PAID
+42,Vinod N,1108644,Harish Kumar Ambati,Retention Evaluator,0.9178,0.0,0.9722,0.0,1,0.05,21,2.0,0.9047619047619048,0.06999999999999999,0,0.15,0,Yes,0.0,0.0,0.0,0.0,0.0,0.0,utilization < threshold
+43,Vinod N,1189186,Kalinga Raju M,Retention Evaluator,1.4201,0.15,0.9773,0.0,1,0.05,21,0.0,1.0,0.1,0,0.15,1,No,0.0,0.0,0.0,0.0,0.0,0.0,unplanned leave
+44,Vinod N,1195525,Kashaboina Rahul Kumar,Retention Evaluator,1.5104,0.15,0.9855,0.55,1,0.05,21,2.0,0.9047619047619048,0.06999999999999999,0,0.15,0,Yes,0.9700000000000001,0.4168333333333343,1857.7817800977996,0.9700000000000001,0.4168333333333343,1857.7817800977996,PAID
+45,Vinod N,1201108,Kathi Chandrahas,Retention Evaluator,1.4471,0.15,0.9842,0.55,1,0.05,21,1.0,0.9523809523809523,0.085,0,0.15,1,No,0.0,0.0,0.0,0.0,0.0,0.0,unplanned leave
+46,Vinod N,1114090,Konda KiranSai,Retention Evaluator,1.4602,0.15,0.982,0.55,1,0.05,21,0.0,1.0,0.1,0,0.15,1,No,0.0,0.0,0.0,0.0,0.0,0.0,unplanned leave
+47,Vinod N,1205063,Manesh Sultan,Retention Evaluator,1.2345,0.15,0.9778,0.0,1,0.05,21,7.5,0.6428571428571428,0.0,0,0.15,1,No,0.0,0.0,0.0,0.0,0.0,0.0,unplanned leave
+48,Vinod N,1201522,Mohan Kumar S,Retention Evaluator,1.493,0.15,0.9866,0.55,1,0.05,21,0.0,1.0,0.1,0,0.15,1,No,0.0,0.0,0.0,0.0,0.0,0.0,unplanned leave
+49,Vinod N,1169232,Mohd ehtesham uddin ansari,Retention Evaluator,1.319,0.15,0.9928,0.55,1,0.05,21,0.0,1.0,0.1,0,0.15,0,Yes,1.0,1.0,4456.893514828777,1.0,1.0,4456.893514828777,PAID
+50,Vinod N,1158603,Mounika Vipirisetti,Retention Evaluator,1.5091,0.15,1.0,0.55,1,0.05,21,6.5,0.6904761904761905,0.0,0,0.15,1,No,0.0,0.0,0.0,0.0,0.0,0.0,unplanned leave
+51,Vinod N,1204406,Nagaraju Beta,Retention Evaluator,1.4837,0.15,0.9891,0.55,1,0.05,21,0.0,1.0,0.1,0,0.15,0,Yes,1.0,1.0,4456.893514828777,1.0,1.0,4456.893514828777,PAID
+52,Vinod N,1114089,Naveen Boyini,Retention Evaluator,1.5194,0.15,1.0,0.55,1,0.05,21,1.0,0.9523809523809523,0.085,0,0.15,0,Yes,0.9850000000000001,0.5423333333333343,2417.1219162088114,0.9850000000000001,0.5423333333333343,2417.1219162088114,PAID
+53,Vinod N,1115416,Naveen Kumar,Retention Evaluator,1.5011,0.15,1.0,0.55,1,0.05,21,0.5,0.9761904761904762,0.1,0,0.15,0,Yes,1.0,1.0,4456.893514828777,1.0,1.0,4456.893514828777,PAID
+54,Vinod N,1194304,Naveen Raghava Raju,Retention Evaluator,1.5,0.15,0.996,0.55,1,0.05,21,2.0,0.9047619047619048,0.06999999999999999,0,0.15,0,Yes,0.9700000000000001,0.4168333333333343,1857.7817800977996,0.9700000000000001,0.4168333333333343,1857.7817800977996,PAID
+55,Vinod N,1202854,Nithin Hatkar,Retention Evaluator,1.4982,0.15,0.9844,0.55,1,0.05,21,3.0,0.8571428571428572,0.0,0,0.15,1,No,0.0,0.0,0.0,0.0,0.0,0.0,unplanned leave
+56,Vinod N,1112382,Pavan Kumar Koriginja,Retention Evaluator,0.9102,0.0,0.9756,0.0,1,0.05,21,5.0,0.7619047619047619,0.0,0,0.15,0,Yes,0.0,0.0,0.0,0.0,0.0,0.0,utilization < threshold
+57,Vinod N,1204446,Poojari Veena,Retention Evaluator,1.4675,0.15,1.0,0.55,1,0.05,21,0.0,1.0,0.1,0,0.15,0,Yes,1.0,1.0,4456.893514828777,1.0,1.0,4456.893514828777,PAID
+58,Vinod N,1158440,Prasanth Pogiri,Retention Evaluator,1.508,0.15,0.9945,0.55,1,0.05,21,2.5,0.8809523809523809,0.0,0,0.15,1,No,0.0,0.0,0.0,0.0,0.0,0.0,unplanned leave
+59,Vinod N,1200884,Prema B N,Retention Evaluator,1.4997,0.15,0.9846,0.55,1,0.05,21,0.0,1.0,0.1,0,0.15,0,Yes,1.0,1.0,4456.893514828777,1.0,1.0,4456.893514828777,PAID
+60,Vinod N,1184824,Priyanka Giragoni,Retention Evaluator,1.4864,0.15,0.9881,0.55,1,0.05,21,1.0,0.9523809523809523,0.085,0,0.15,1,No,0.0,0.0,0.0,0.0,0.0,0.0,unplanned leave
+61,Vinod N,1168496,Ramya R,Retention Evaluator,1.5057,0.15,1.0,0.55,1,0.05,21,2.0,0.9047619047619048,0.06999999999999999,0,0.15,0,Yes,0.9700000000000001,0.4168333333333343,1857.7817800977996,0.9700000000000001,0.4168333333333343,1857.7817800977996,PAID
+62,Vinod N,1211433,S Abdul Nayeem,Retention Evaluator,1.4075,0.15,1.0,0.55,1,0.05,21,1.0,0.9523809523809523,0.085,0,0.15,0,Yes,0.9850000000000001,0.5423333333333343,2417.1219162088114,0.9850000000000001,0.5423333333333343,2417.1219162088114,PAID
+63,Vinod N,1169517,Sanjai V,Retention Evaluator,1.4625,0.15,0.9887,0.55,1,0.05,21,0.0,1.0,0.1,0,0.15,0,Yes,1.0,1.0,4456.893514828777,1.0,1.0,4456.893514828777,PAID
+64,Vinod N,1200853,Sarika R,Retention Evaluator,1.4094,0.15,0.9754,0.0,1,0.05,21,1.0,0.9523809523809523,0.085,0,0.15,0,Yes,0.0,0.0,0.0,0.0,0.0,0.0,quality < threshold
+65,Vinod N,1204507,Shivaraj Yaara,Retention Evaluator,1.5063,0.15,0.9701,0.0,1,0.05,21,1.0,0.9523809523809523,0.085,0,0.15,0,Yes,0.0,0.0,0.0,0.0,0.0,0.0,quality < threshold
+66,Vinod N,1158378,Shivavarun Kumar,Retention Evaluator,1.4911,0.15,0.9758,0.0,1,0.05,21,3.0,0.8571428571428572,0.0,0,0.15,0,Yes,0.0,0.0,0.0,0.0,0.0,0.0,quality < threshold
+67,Vinod N,1214385,sindhoor Ramesh nadiga,Retention Evaluator,1.2679,0.15,1.0,0.55,1,0.05,21,0.0,1.0,0.1,0,0.15,0,Yes,1.0,1.0,4456.893514828777,1.0,1.0,4456.893514828777,PAID
+68,Vinod N,1168965,Sirisha C,Retention Evaluator,1.5086,0.15,0.9843,0.55,1,0.05,21,0.0,1.0,0.1,0,0.15,0,Yes,1.0,1.0,4456.893514828777,1.0,1.0,4456.893514828777,PAID
+69,Vinod N,1213348,suhana sayadi,Retention Evaluator,1.4475,0.15,1.0,0.55,1,0.05,21,4.0,0.8095238095238095,0.0,0,0.15,0,Yes,0.0,0.0,0.0,0.0,0.0,0.0,leaves > limit
+70,Vinod N,1205988,Sunnapugunta Yaswanth,Retention Evaluator,1.5057,0.15,0.9955,0.55,1,0.05,21,0.0,1.0,0.1,0,0.15,0,Yes,1.0,1.0,4456.893514828777,1.0,1.0,4456.893514828777,PAID
+71,Vinod N,1162804,Sushmitha L,Retention Evaluator,,,,,1,0.05,21,3.0,0.8571428571428572,0.0,0,0.15,0,Yes,0.0,0.0,0.0,,0.0,0.0,leaves > limit
+72,Vinod N,1159679,Syed Mujibulla,Retention Evaluator,1.5075,0.15,1.0,0.55,1,0.05,21,1.0,0.9523809523809523,0.085,0,0.15,0,Yes,0.9850000000000001,0.5423333333333343,2417.1219162088114,0.9850000000000001,0.5423333333333343,2417.1219162088114,PAID
+73,Vinod N,1151643,Thinnanula Prasad,Retention Evaluator,0.7906,0.0,0.9794,0.0,1,0.05,21,1.0,0.9523809523809523,0.085,0,0.15,0,Yes,0.0,0.0,0.0,0.0,0.0,0.0,utilization < threshold
+74,Vinod N,1184876,Vinod Pujari,Retention Evaluator,0.6612,0.0,1.0,0.55,1,0.05,21,1.0,0.9523809523809523,0.085,0,0.15,1,No,0.0,0.0,0.0,0.0,0.0,0.0,unplanned leave
+75,Vinod N,1215931,Adavi Srikanth,Retention Evaluator,,,,,1,0.05,21,1.0,0.9523809523809523,0.085,0,0.15,0,Yes,0.0,0.0,0.0,,0.0,0.0,other / below gate
+76,Vinod N,1215982,Aishwarya Savadatti,Retention Evaluator,0.0086,0.0,1.0,0.55,1,0.05,21,0.0,1.0,0.1,0,0.15,0,Yes,0.0,0.0,0.0,0.0,0.0,0.0,utilization < threshold
+77,Vinod N,1217696,Antony Nerudu,Retention Evaluator,,,,,1,0.05,21,0.0,1.0,0.1,0,0.15,0,Yes,0.0,0.0,0.0,,0.0,0.0,other / below gate
+78,Vinod N,1179235,Banothu Bharath Rathod,Retention Evaluator,0.4083,0.0,1.0,0.55,1,0.05,21,0.0,1.0,0.1,0,0.15,0,Yes,0.0,0.0,0.0,0.0,0.0,0.0,utilization < threshold
+79,Vinod N,1215933,Bharathi Atukuru,Retention Evaluator,0.5982,0.0,1.0,0.55,1,0.05,21,0.5,0.9761904761904762,0.1,0,0.15,0,Yes,0.0,0.0,0.0,0.0,0.0,0.0,utilization < threshold
+80,Vinod N,1215973,Bhavani Soma,Retention Evaluator,0.2313,0.0,1.0,0.55,1,0.05,21,1.0,0.9523809523809523,0.085,0,0.15,0,Yes,0.0,0.0,0.0,0.0,0.0,0.0,utilization < threshold
+81,Vinod N,1205984,Dupati Karthik,Retention Evaluator,0.0,0.0,1.0,0.55,1,0.05,21,0.0,1.0,0.1,0,0.15,0,Yes,0.0,0.0,0.0,0.0,0.0,0.0,utilization < threshold
+82,Vinod N,1216748,Jilloju Kavya,Retention Evaluator,,,,,1,0.05,21,0.0,1.0,0.1,0,0.15,0,Yes,0.0,0.0,0.0,,0.0,0.0,other / below gate
+83,Vinod N,1206076,Konathala Hemanthkumar,Retention Evaluator,0.0,0.0,1.0,0.55,1,0.05,21,0.0,1.0,0.1,0,0.15,0,Yes,0.0,0.0,0.0,0.0,0.0,0.0,utilization < threshold
+84,Vinod N,1217724,Konduru Akhil,Retention Evaluator,,,,,1,0.05,21,0.0,1.0,0.1,0,0.15,0,Yes,0.0,0.0,0.0,,0.0,0.0,other / below gate
+85,Vinod N,1216841,Krishna Preethi Singamshetty,Retention Evaluator,,,,,1,0.05,21,0.0,1.0,0.1,0,0.15,0,Yes,0.0,0.0,0.0,,0.0,0.0,other / below gate
+86,Vinod N,1217613,Krishnahari Tc,Retention Evaluator,,,,,1,0.05,21,0.0,1.0,0.1,0,0.15,0,Yes,0.0,0.0,0.0,,0.0,0.0,other / below gate
+87,Vinod N,1215561,Krishnakumar R,Retention Evaluator,,,,,1,0.05,21,0.0,1.0,0.1,0,0.15,0,Yes,0.0,0.0,0.0,,0.0,0.0,other / below gate
+88,Vinod N,1216789,M B V Aditya Phanindra Meher,Retention Evaluator,,,,,1,0.05,21,0.0,1.0,0.1,0,0.15,0,Yes,0.0,0.0,0.0,,0.0,0.0,other / below gate
+89,Vinod N,1205051,Mahesh Battu,Retention Evaluator,0.0,0.0,1.0,0.55,1,0.05,21,0.0,1.0,0.1,0,0.15,0,Yes,0.0,0.0,0.0,0.0,0.0,0.0,utilization < threshold
+90,Vinod N,1216784,Nambaru Sandhya,Retention Evaluator,,,,,1,0.05,21,0.0,1.0,0.1,0,0.15,0,Yes,0.0,0.0,0.0,,0.0,0.0,other / below gate
+91,Vinod N,1214665,Pedhimeni Saikumari,Retention Evaluator,0.6458,0.0,1.0,0.55,1,0.05,21,0.0,1.0,0.1,0,0.15,0,Yes,0.0,0.0,0.0,0.0,0.0,0.0,utilization < threshold
+92,Vinod N,1217726,Prashanth S Shivanagutti,Retention Evaluator,,,,,1,0.05,21,0.0,1.0,0.1,0,0.15,0,Yes,0.0,0.0,0.0,,0.0,0.0,other / below gate
+93,Vinod N,1217642,Ramigani Munirathna,Retention Evaluator,,,,,1,0.05,21,0.0,1.0,0.1,0,0.15,0,Yes,0.0,0.0,0.0,,0.0,0.0,other / below gate
+94,Vinod N,1216776,S Preethy.,Retention Evaluator,,,,,1,0.05,21,0.0,1.0,0.1,0,0.15,0,Yes,0.0,0.0,0.0,,0.0,0.0,other / below gate
+95,Vinod N,1216790,Sai Kumar Aerucala,Retention Evaluator,,,,,1,0.05,21,0.0,1.0,0.1,0,0.15,0,Yes,0.0,0.0,0.0,,0.0,0.0,other / below gate
+96,Vinod N,1215970,Sainath Ganjikunta,Retention Evaluator,0.465,0.0,1.0,0.55,1,0.05,21,2.0,0.9047619047619048,0.06999999999999999,0,0.15,0,Yes,0.0,0.0,0.0,0.0,0.0,0.0,utilization < threshold
+97,Vinod N,1216056,Sakthi Sridhar S,Retention Evaluator,0.4698,0.0,1.0,0.55,1,0.05,21,0.0,1.0,0.1,0,0.15,0,Yes,0.0,0.0,0.0,0.0,0.0,0.0,utilization < threshold
+98,Vinod N,1215974,Sambu Sowmya Gupta,Retention Evaluator,0.2277,0.0,1.0,0.55,1,0.05,21,0.5,0.9761904761904762,0.1,0,0.15,0,Yes,0.0,0.0,0.0,0.0,0.0,0.0,utilization < threshold
+99,Vinod N,1216749,Shaik Faheem Pasha,Retention Evaluator,,,,,1,0.05,21,0.0,1.0,0.1,0,0.15,0,Yes,0.0,0.0,0.0,,0.0,0.0,other / below gate
+100,Vinod N,1216329,Shaik Mansoor,Retention Evaluator,,,,,1,0.05,21,0.0,1.0,0.1,0,0.15,0,Yes,0.0,0.0,0.0,,0.0,0.0,other / below gate
+101,Vinod N,1215840,Simran Chakravarthy Pothuraju,Retention Evaluator,0.0,0.0,1.0,0.55,1,0.05,21,1.5,0.9285714285714286,0.07750000000000001,0,0.15,0,Yes,0.0,0.0,0.0,0.0,0.0,0.0,utilization < threshold
+102,Vinod N,1213600,Siva Prasad,Retention Evaluator,,,,,1,0.05,21,0.0,1.0,0.1,0,0.15,0,Yes,0.0,0.0,0.0,,0.0,0.0,other / below gate
+103,Vinod N,1215103,Tanuja Nakka,Retention Evaluator,0.0,0.0,1.0,0.55,1,0.05,21,0.0,1.0,0.1,0,0.15,0,Yes,0.0,0.0,0.0,0.0,0.0,0.0,utilization < threshold
+104,Vinod N,1217318,Thatipamula Roshini,Retention Evaluator,,,,,1,0.05,21,1.0,0.9523809523809523,0.085,0,0.15,0,Yes,0.0,0.0,0.0,,0.0,0.0,other / below gate
+105,Vinod N,1215983,Veeramalla Devender,Retention Evaluator,0.0,0.0,1.0,0.55,1,0.05,21,1.0,0.9523809523809523,0.085,0,0.15,0,Yes,0.0,0.0,0.0,0.0,0.0,0.0,utilization < threshold
+106,Vinod N,1215620,Vinay Kumar Chintha,Retention Evaluator,0.0,0.0,1.0,0.55,1,0.05,21,0.0,1.0,0.1,0,0.15,0,Yes,0.0,0.0,0.0,0.0,0.0,0.0,utilization < threshold
+107,Vinod N,1216581,vinay V A,Retention Evaluator,,,,,1,0.05,21,0.0,1.0,0.1,0,0.15,0,Yes,0.0,0.0,0.0,,0.0,0.0,other / below gate
